@@ -1,0 +1,3 @@
+.aika-result { max-height: 60vh; overflow-y: auto; }
+.aika-prompt .setting-item-control { width: 100%; }
+.aika-prompt textarea, .aika-prompt input { width: 100%; }

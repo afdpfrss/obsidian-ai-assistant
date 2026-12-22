@@ -1,0 +1,9 @@
+{
+  "id": "ai-knowledge-assistant",
+  "name": "AI Knowledge Assistant",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "ノートの要約・タグ/リンク提案・週次ふりかえり・保管庫への質問を、Ollama / OpenAI / Claude / Gemini で。",
+  "author": "Suno12",
+  "isDesktopOnly": false
+}

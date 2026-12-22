@@ -1,0 +1,33 @@
+{
+  "name": "obsidian-ai-assistant",
+  "version": "0.1.0",
+  "description": "Obsidian × 生成AI ナレッジアシスタント(プラグイン + MCP サーバー)",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit && node esbuild.config.mjs production",
+    "build:plugin": "node esbuild.config.mjs production plugin",
+    "build:mcp": "node esbuild.config.mjs production mcp",
+    "test": "npm run build:mcp && vitest run",
+    "typecheck": "tsc -noEmit",
+    "mcp": "node dist/mcp-server.mjs",
+    "demo": "tsx scripts/demo.ts",
+    "shots": "node scripts/shots.mjs"
+  },
+  "license": "MIT",
+  "author": "Suno12",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "marked": "^18.4.4",
+    "obsidian": "^1.16.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  }
+}
