@@ -157,4 +157,4 @@ npm run shots     # 生成結果を画像にする(Playwright + Chrome が必要
 
 個人制作です。設計・実装に Claude Code(AI)を活用しています。Obsidian・生成AI・MCP・Claude を使った業務の仕組みづくりのご依頼は、クラウドワークス / ランサーズ / ココナラの Suno12 までお願いします。
 
-ライセンス: MIT
+ライセンス: 閲覧のみ・無断利用禁止(`LICENSE` を参照)

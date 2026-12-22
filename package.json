@@ -15,7 +15,7 @@
     "demo": "tsx scripts/demo.ts",
     "shots": "node scripts/shots.mjs"
   },
-  "license": "MIT",
+  "license": "UNLICENSED",
   "author": "Suno12",
   "devDependencies": {
     "@types/node": "^26.6.12",
